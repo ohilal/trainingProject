@@ -121,16 +121,16 @@ h6,
 }
 
 .btn-darkteal {
-  --bs-btn-color: #fff;
-  --bs-btn-bg: var(--darkteal);
-  --bs-btn-border-color: var(--darkteal);
-  --bs-btn-hover-bg: #4f7785;
-  --bs-btn-hover-border-color: #c9c9c9;
-  --bs-btn-active-bg: #3a7285;
-  --bs-btn-active-border-color: #3a728557;
-  --bs-btn-disabled-bg: var(--darkteal);
-  --bs-btn-disabled-border-color: var(--darkteal);
-  --bs-btn-focus-shadow-rgb: 205, 26, 28;
+  color: #fff;
+  background-color: #22596e;
+  border-color: #22596e;
+}
+
+.btn.btn-darkteal:hover,
+.btn.btn-darkteal:focus {
+  color: #fff;
+  background-color: #4f7785;
+  border-color: #4f7785;
 }
 
 /*** Navbar ***/
@@ -427,7 +427,7 @@ h6,
 
 /*** About ***/
 .progress {
-    height: 5px;
+    /* height: 5px; */
 }
 
 .progress .progress-bar {
@@ -730,4 +730,85 @@ background: linear-gradient(45deg,rgba(180, 203, 226, 1) 0%, rgba(163, 193, 194,
 .footer .footer-menu a:hover {
     color: var(--secondary);
 }
+/*-------- Progrss Cards------------------*/
 
+.step-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.step-icon,
+.step-title,
+.step-text{
+    opacity:0;
+}
+
+/* Icon Animation */
+.step-icon{
+    width:120px;
+    max-width:100%;
+    transform:scale(.3) rotate(-15deg);
+    animation:iconAppear .7s forwards;
+}
+
+/* Title Animation */
+.step-title{
+    transform:translateY(15px);
+    animation:titleAppear .5s forwards;
+}
+
+/* Text Animation */
+.step-text{
+    transform:translateY(10px);
+    animation:textAppear .5s forwards;
+    font-size:0.9rem;
+}
+
+/* Delays */
+
+/* CARD 1 */
+.step-1 .step-icon{ animation-delay:.2s; }
+.step-1 .step-title{ animation-delay:.7s; }
+.step-1 .step-text{ animation-delay:1s; }
+
+/* CARD 2 */
+.step-2 .step-icon{ animation-delay:1.2s; }
+.step-2 .step-title{ animation-delay:1.7s; }
+.step-2 .step-text{ animation-delay:2s; }
+
+/* CARD 3 */
+.step-3 .step-icon{ animation-delay:2.2s; }
+.step-3 .step-title{ animation-delay:2.7s; }
+.step-3 .step-text{ animation-delay:3s; }
+
+@keyframes iconAppear{
+    0%{
+        opacity:0;
+        transform:scale(.3) rotate(-15deg);
+    }
+
+    70%{
+        opacity:1;
+        transform:scale(1.1) rotate(3deg);
+    }
+
+    100%{
+        opacity:1;
+        transform:scale(1) rotate(0deg);
+    }
+}
+
+@keyframes titleAppear{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes textAppear{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}

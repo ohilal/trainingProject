@@ -19,9 +19,14 @@
                 <a href="{{ route('front.events') }}" class="btn btn-light  btn-sm py-sm-3 px-sm-5 rounded-pill me-3 animated  slideInLeft">الفعاليات</a>
                
             </div>
-            <div class="col-lg-7 text-center text-lg-start">
+            <!-- <div class="col-lg-7 text-center text-lg-start">
                 <img class="img-fluid animated zoomIn" src="front/img/header.png" alt="" style="border-radius:25px;">
-            </div>
+            </div> -->
+<div style="flex: 1; display: flex; justify-content: flex-end;">
+    <video id="hero-video" autoplay muted playsinline style="width: 100%; max-width: 600px; height: auto; background: transparent;">
+            <source src="{{ asset('front/img/hero.webm') }}" type="video/webm">
+        </video>
+    </div>
         </div>
     </div>
 </div>
@@ -332,4 +337,13 @@
     </div>
 </div>
 <!-- Team End -->
-@endsection
+<script>
+   const heroVideo = document.getElementById('hero-video');
+const entranceEndTime = 4.0;
+
+heroVideo.addEventListener('ended', function() {
+    heroVideo.currentTime = entranceEndTime;
+    heroVideo.play();
+});
+</script>
+@endsection 

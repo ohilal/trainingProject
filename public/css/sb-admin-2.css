@@ -2684,6 +2684,19 @@ textarea.form-control.is-invalid {
   border-radius: 0.35rem;
   transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
 }
+/*------------------ btn-darkteal ------------------*/
+.btn-darkteal {
+  color: #fff;
+  background-color: #22596e;
+  border-color: #22596e;
+}
+
+.btn.btn-darkteal:hover,
+.btn.btn-darkteal:focus {
+  color: #fff;
+  background-color: #4f7785;
+  border-color: #4f7785;
+}
 
 @media (prefers-reduced-motion: reduce) {
   .btn {

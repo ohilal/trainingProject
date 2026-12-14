@@ -83,9 +83,12 @@
     @enderror
 </div>
     
-    <button type="submit" class="btn btn-primary mt-3" >تسجيل الدخول</button>
+    <button type="submit" class="btn btn-darkteal mt-3 rounded-pill"  >تسجيل الدخول</button>
 </form>
-                                </div>
+<div style="background-color: var(--bs-info-bg-subtle);" class="mt-3">
+<i class="fas fa-info-circle text-darkteal pl-2"> </i><small>استخدم اسم المستخدم وكلمة المرور الخاصة  بجهاز الكمبيوتر.</small>
+                               </div> 
+                            </div>
                             </div>
                         </div>
                     </div>

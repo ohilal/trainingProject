@@ -15,6 +15,7 @@
 <script src="{{ URL::to('js/custom.js') }}"></script>
 <script defer src="/vendor/alpinejs/alpinejs.min.js"></script>
 <script src="{{ URL::to('vendor/jQuery-TE/jquery-te-1.4.0.min.js') }}"></script>
+<script src="{{ URL::to('public/js/confetti.js') }}"></script>
 	@yield('js')
 	@stack('js')
 	<script src="{{ URL::to('front/lib/lightbox/js/lightbox.min.js') }}"></script>

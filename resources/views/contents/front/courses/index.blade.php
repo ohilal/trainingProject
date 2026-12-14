@@ -4,9 +4,112 @@
 @section("content")
 <div class="space"></div>
 
+<!-- <div class="row mx-auto col-lg-9 col-sm-12">
+   <div class="col-lg-4 col-sm-12 " >
+    <div class="card shadow mb-4 border-bottom-info  mx-auto">
+      
+        <div class="card-body">
+            <h4 class="text-nowrap text-darkteal">
+            <img src="/front/img/choose3.png" class="img-fluid" alt="اختر" >
 
+             اختر </h4>
+             <div class="card-text">اختر الدورة التدريبية المناسبة لك</div>
+        </div>
+    </div>
+</div>
+
+   <div class="col-lg-4 col-sm-12 " >
+    <div class="card shadow mb-4 border-bottom-info  mx-auto">
+     
+        <div class="card-body">
+            <h4 class="text-nowrap text-darkteal">
+            <img src="/front/img/login.png" class="img-fluid" alt="اختر" >
+
+               سجل </h4>
+             <div class="card-text">سجل دخولك لتصفح تفاصيل الدورات  </div>
+        </div>
+    </div>
+</div>
+
+   <div class="col-lg-4 col-sm-12 " >
+    <div class="card shadow mb-4 border-bottom-info  mx-auto">
+      
+        <div class="card-body">
+            <h4 class="text-nowrap text-darkteal">
+            <img src="/front/img/enroll1.png" class="img-fluid" alt="اختر" >
+
+               اشترك</h4>
+                <div class="card-text">اشترك في الدورة التدريبية  </div>
+        </div>
+    </div>
+</div>
+
+</div> -->
+<!----------------------------- New Steps--------------------------->
+<div class="row mx-auto col-lg-10 col-sm-12 enrollment-steps d-flex flex-row " style="justify-content: center;">
+
+    <div class="col-lg-3 col-sm-12">
+        <div class="card step-card shadow mb-4 border-bottom-info mx-auto step-1">
+
+            <div class="card-body text-center">
+
+                <img src="/front/img/choose3.png"
+                     class="step-icon img-fluid" style="height:75px;width:auto;">
+
+                <h4 class="step-title text-nowrap text-darkteal">
+                    اختر
+                </h4>
+
+                <div class="step-text card-text">
+                    اختر الدورة التدريبية المناسبة لك
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-sm-12">
+        <div class="card step-card shadow mb-4 border-bottom-info mx-auto step-2">
+
+            <div class="card-body text-center">
+
+                <img src="/front/img/login.png"
+                     class="step-icon" style="height:75px;width:auto;">
+
+                <h4 class="step-title text-nowrap text-darkteal">
+                    سجل
+                </h4>
+
+                <div class="step-text card-text">
+                    سجل دخولك لتصفح تفاصيل الدورات
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-3 col-sm-12">
+        <div class="card step-card shadow mb-4 border-bottom-info mx-auto step-3">
+
+            <div class="card-body text-center">
+
+                <img src="/front/img/enroll1.png"
+                     class="step-icon" style="height:75px; width:auto;">
+
+                <h4 class="step-title text-nowrap text-darkteal">
+                    اشترك
+                </h4>
+
+                <div class="step-text card-text">
+                    اشترك في الدورة التدريبية
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+</div>
 <!-- Projects Start -->
-<div class="container-xxl py-5">
     <div class="container py-5 px-lg-5">
         <div class="wow fadeInUp" data-wow-delay="0.1s">
 
@@ -36,7 +139,7 @@
             <!-- course End -->
        </div>
     </div>
-</div>  
+ 
 <hr/>
 <!-- <h1>Courses in {{ $department?->title }}</h1>
 
